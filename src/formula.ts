@@ -1,0 +1,5 @@
+export const formula = `Prompt P=MILO+beat+camera+LOOK+NEG. MILO=small orange tabby cat,big green eyes,blue knitted scarf. LOOK=Pixar-style 3D,soft warm light,rain,gold lantern glow. NEG=no redesign,morph,flicker.
+Chain: Krita->ComfyUI LTXV-13B 0.9.8-distilled->Resolve. 1 Build turnaround sheet+milo_ref.png; carry both across every scene. 2 Per scene: prompt P; pin start/end frames at 0/120,strength 1; fixed seed 417209,121 frames,576x1024,24fps; slow continuous action, locked/slow-push camera. 3 Export 1080x1920.
+Scenes: 1 Milo walks alone,gentle rain,unlit lantern; lateral track. 2 nose brushes lantern; gold blooms,rain becomes sparkles; push-in. 3 shares lantern light with friends under one big umbrella; locked camera.
+Sound=single-source: milo_meow.wav=Milo's only voice; no repitch,0.4s reverb; friends silent. Soft rain loop -24LUFS. Music: 72bpm C-major felt-piano loop C-G-Am-F; -30LUFS S1,-24LUFS S2-3.
+Carry: reuse all locks; match prior end-frame lantern position/light; bridge rain/music across cuts.`;
